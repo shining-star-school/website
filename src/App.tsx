@@ -10,6 +10,7 @@ import Admissions from "./pages/Admissions";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import Academics from "./pages/Academics";
+import SchoolApp from "./pages/SchoolApp";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ const App = () => (
             <Route path="/academics" element={<Academics/>} />
             <Route path="/admissions" element={<Admissions />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/school-app" element={<SchoolApp />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Layout>

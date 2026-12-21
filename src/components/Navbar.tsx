@@ -108,6 +108,7 @@ const Navbar = () => {
     { name: 'About', path: '/about' },
     { name: 'Academics', path: '/academics' },
     { name: 'Admissions', path: '/admissions' },
+    { name: 'School App', path: '/school-app' },
     { name: 'Contact Us', path: '/contact' },
   ];
 
