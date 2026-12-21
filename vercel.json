@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/school-app/download",
+      "destination": "https://github.com/shining-star-school/website/releases/latest/download/shining-star-school.apk",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
