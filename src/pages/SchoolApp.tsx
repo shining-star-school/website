@@ -5,7 +5,7 @@ import logo from '@/assets/logo.jpg';
 
 // Stable link: always points at the newest APK (see vercel.json redirect)
 const DOWNLOAD_URL = '/school-app/download';
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.0.1';
 
 const features = [
   { icon: BookOpen, title: 'Homework', text: "See your child's daily homework class-wise, with due dates." },
